@@ -5,6 +5,8 @@
 > 一份从开场到三种结局的完整答案 + 解谜依据。**含全流程剧透**，建议卡关时按章节查阅。
 >
 > 适用版本：存档 `version: 10`，时间线 `2016-06-04（第 2 天）→ 2016-06-08（第 -2 天）`。
+>
+> 作者：**Minecraftmc22** · 博客：<https://minecraftmc22.top> · GitHub：<https://github.com/minecraftmc22> · 在线攻略站：<https://minecraftmc22.github.io/nanjiang-arg-guide/>
 
 ---
 
@@ -244,3 +246,15 @@
 最终试卷  1 C  2 D  3 C  4 D  5 AC  6 D  7 A  8 ABC  9 B  10 D
 真结局 = 教师端删除「许知夏」学籍档案 + 考试全空交卷
 ```
+
+---
+
+### 关于作者
+
+- 作者：**Minecraftmc22**
+- 博客：<https://minecraftmc22.top>
+- GitHub：<https://github.com/minecraftmc22>
+- 在线攻略站：<https://minecraftmc22.github.io/nanjiang-arg-guide/>
+- 攻略站源码：<https://github.com/minecraftmc22/nanjiang-arg-guide>
+
+本攻略依据游戏 v10 逻辑整理，游戏内人名、电话、网址均为虚构；游戏版权归原作者所有。
