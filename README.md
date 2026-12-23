@@ -4,6 +4,8 @@
 
 **在线访问：** <https://minecraftmc22.github.io/nanjiang-arg-guide/>
 
+**作者：** [Minecraftmc22](https://github.com/minecraftmc22) · 博客 [minecraftmc22.top](https://minecraftmc22.top)
+
 ## 内容
 
 | 文件 | 说明 |
