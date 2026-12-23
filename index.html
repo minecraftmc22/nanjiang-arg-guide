@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#080b10">
+<meta name="author" content="Minecraftmc22">
 <meta name="color-scheme" content="dark">
 <meta name="description" content="《南疆市第一中学 · 青禾通讯》ARG 完整解密攻略：账号密码、三辑校史勘误答案、专项审核、林雨与宿舍逃脱、教务查分、最终试卷答案与真结局条件。">
 <meta property="og:title" content="《南疆市第一中学 · 青禾通讯》ARG 完整攻略">
@@ -276,6 +277,10 @@ body.locked{overflow:hidden}
 .gate-actions .btn[disabled]{opacity:.45;cursor:not-allowed;box-shadow:none;filter:none}
 .gate-note{font-size:12px;color:var(--dim);margin:8px 0 0}
 .linklike{border:none;background:none;color:var(--dim);font:inherit;font-size:12px;cursor:pointer;padding:0;text-decoration:underline;text-underline-offset:2px}
+.about-id{display:flex;align-items:center;gap:12px}
+.about-seal{width:46px;height:46px;font-size:20px;border-radius:11px}
+.about-name{font-family:var(--serif);font-size:19px;letter-spacing:.04em}
+.about-links{display:flex;flex-wrap:wrap;gap:10px}
 .linklike:hover{color:var(--ink)}
 @media (prefers-reduced-motion: reduce){.gate-card{animation:none}}
 @media (max-width:520px){.gate{padding:14px}.gate-card{padding:22px 18px 18px}}
@@ -326,7 +331,7 @@ body.locked{overflow:hidden}
       <button type="button" class="btn primary" id="gateAccept" disabled>已阅读并同意 · 进入攻略</button>
       <a class="btn" href="https://play.nanjiangyizhong.top/mobile-chat-preview?play=1" target="_blank" rel="noopener">不同意 · 先去玩游戏</a>
     </div>
-    <p class="gate-note">同意结果只保存在本机浏览器（localStorage），下次访问不再提示。</p>
+    <p class="gate-note">本攻略由 Minecraftmc22 整理 · 同意结果只保存在本机浏览器（localStorage），下次访问不再提示。</p>
   </div>
 </div>
 
@@ -358,6 +363,7 @@ body.locked{overflow:hidden}
       <a href="#endings"><span class="n">10</span>三个结局</a>
       <a href="#extras"><span class="n">11</span>后续剧情</a>
       <a href="#faq"><span class="n">12</span>FAQ &amp; 速查卡</a>
+      <a href="#about"><span class="n">13</span>关于本攻略 &amp; 作者</a>
     </nav>
     <div class="side-card">
       <b>你的通关进度</b>
@@ -372,6 +378,7 @@ body.locked{overflow:hidden}
       <h1>《南疆市第一中学 · 青禾通讯》<br><em>完整解密攻略</em></h1>
       <p class="lead">从开场到三种结局的全部答案、推导依据与操作顺序。含全流程剧透，卡关时按章节查阅即可。</p>
       <div class="chips">
+        <span class="chip">作者：<b>Minecraftmc22</b></span>
         <span class="chip">入口：<b>play.nanjiangyizhong.top/mobile-chat-preview?play=1</b></span>
         <span class="chip">存档版本：<b>v10</b></span>
         <span class="chip">时间线：<b>2016-06-04 → 2016-06-08</b></span>
@@ -872,17 +879,44 @@ body.locked{overflow:hidden}
 真结局 = 教师端删除「许知夏」学籍档案 + 考试全空交卷</div>
       <div style="margin-top:8px"><button class="btn" id="copyCheat" type="button">📋 复制速查卡</button></div>
 
-      <footer class="foot">
-        <span>《南疆市第一中学 · 青禾通讯》非官方攻略 · 答案按游戏 v10 逻辑核验 · 含剧透</span>
-        <span>
-          <a href="https://github.com/minecraftmc22/nanjiang-arg-guide" target="_blank" rel="noopener">GitHub 仓库</a>
-          &nbsp;·&nbsp;
-          <a href="./南疆一中ARG完整攻略.md" target="_blank" rel="noopener">Markdown 版</a>
-          &nbsp;·&nbsp;
-          <button type="button" class="linklike" id="showGateBtn">剧透声明</button>
-        </span>
-      </footer>
     </section>
+
+    <!-- 13 about -->
+    <section class="sec" id="about">
+      <div class="sec-head"><span class="sec-num">13</span><h2>关于本攻略 &amp; 作者</h2></div>
+      <div class="card">
+        <div class="about-id">
+          <div class="brand-seal about-seal">攻</div>
+          <div>
+            <b class="about-name">Minecraftmc22</b>
+            <p class="muted" style="margin:2px 0 0;font-size:13px">攻略整理 · 网站制作</p>
+          </div>
+        </div>
+        <p class="muted" style="font-size:13.5px;margin:12px 0 14px">
+          本攻略站依据《南疆市第一中学 · 青禾通讯》v10 游戏逻辑逐条核验答案并整理成页，仅供卡关与收藏参考。<br>
+          游戏版权归原作者所有；游戏内人名、电话、网址均为虚构。如原作者或相关方要求，可随时下架本站。
+        </p>
+        <div class="about-links">
+          <a class="btn" href="https://minecraftmc22.top" target="_blank" rel="noopener">🌐 博客 · minecraftmc22.top</a>
+          <a class="btn" href="https://github.com/minecraftmc22" target="_blank" rel="noopener">🐙 GitHub · @minecraftmc22</a>
+          <a class="btn" href="https://github.com/minecraftmc22/nanjiang-arg-guide" target="_blank" rel="noopener">📦 本站源码仓库</a>
+          <a class="btn" href="./南疆一中ARG完整攻略.md" target="_blank" rel="noopener">📄 Markdown 版攻略</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="foot">
+      <span>© 2026 <a href="https://github.com/minecraftmc22" target="_blank" rel="noopener">Minecraftmc22</a> · 《南疆市第一中学 · 青禾通讯》非官方攻略 · 含剧透</span>
+      <span>
+        <a href="https://minecraftmc22.top" target="_blank" rel="noopener">博客</a>
+        &nbsp;·&nbsp;
+        <a href="https://github.com/minecraftmc22/nanjiang-arg-guide" target="_blank" rel="noopener">GitHub 仓库</a>
+        &nbsp;·&nbsp;
+        <a href="./南疆一中ARG完整攻略.md" target="_blank" rel="noopener">Markdown</a>
+        &nbsp;·&nbsp;
+        <button type="button" class="linklike" id="showGateBtn">剧透声明</button>
+      </span>
+    </footer>
   </main>
 </div>
 
